@@ -1,0 +1,6 @@
+@Maker_Checker_Impl_HostAddress = http://localhost:5075
+
+GET {{Maker_Checker_Impl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
